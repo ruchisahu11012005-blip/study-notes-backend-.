@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: study-notes-backend
+    env: node
+    rootDir: .
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: MONGO_URL
+        sync: false
